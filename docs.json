@@ -1,0 +1,30 @@
+{
+  "plugin": {
+    "name": "testplugin",
+    "display_name": "تست ساده",
+    "version": "1.0.0",
+    "description": "افزونه تست برای آزمایش سیستم",
+    "author": "تست"
+  },
+  "api_endpoints": [
+    {
+      "name": "hello",
+      "method": "POST",
+      "description": "سلام گفتن به کاربر",
+      "example_request": "callCentralAPI('testplugin', 'hello', {name: 'علی'})"
+    },
+    {
+      "name": "time",
+      "method": "POST",
+      "description": "دریافت زمان فعلی", 
+      "example_request": "callCentralAPI('testplugin', 'time', {})"
+    }
+  ],
+  "views": [
+    {
+      "name": "greeting",
+      "description": "کارت خوش‌آمدگویی",
+      "usage_example": "getViewFromCentral('testplugin', 'greeting', {name: 'علی'})"
+    }
+  ]
+}

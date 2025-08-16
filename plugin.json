@@ -1,0 +1,8 @@
+{
+  "name": "testplugin",
+  "version": "1.0.0", 
+  "description": "افزونه تست ساده",
+  "author": "تست",
+  "api_endpoints": ["hello", "time"],
+  "views": ["greeting"]
+}
